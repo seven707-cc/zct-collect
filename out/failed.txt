@@ -1,70 +1,70 @@
-oRhkf2hNcdQ	BOT_CHECK
-acmeSGfGpCY	BOT_CHECK
-2ShVvki6VAM	BOT_CHECK
-ce_tjcL8oeI	BOT_CHECK
-pEd3KtfdrnU	BOT_CHECK
-v8CJKCKxX4Q	BOT_CHECK
-XpjPAWu522E	BOT_CHECK
-JWDdn1k_Zb0	BOT_CHECK
-Cp-oHYPhuP0	BOT_CHECK
-MYRHo-E79iw	BOT_CHECK
--uVbEHvkrpg	BOT_CHECK
-NCDdX40qwZg	BOT_CHECK
-KaZ3mUsuTAw	BOT_CHECK
-DdatAHPrCzQ	BOT_CHECK
-w2oX2rgUvCM	BOT_CHECK
-YUEo252IpsA	BOT_CHECK
-hdbwYMq_IcQ	BOT_CHECK
-cQml5-AfTGI	BOT_CHECK
-41JfSiPGtBU	BOT_CHECK
-c9p7Lpdbf98	BOT_CHECK
-iyhe0du7e9E	BOT_CHECK
-bhjzm7giTPg	BOT_CHECK
-CQRXLt0_jW4	BOT_CHECK
-EOMhE5I1Igo	BOT_CHECK
-67x_qU5UJUA	BOT_CHECK
-3uFquoDr9Us	BOT_CHECK
-qYdejVkYWi0	BOT_CHECK
-OQM4J0sqb7E	BOT_CHECK
-BIiwmOlpDro	BOT_CHECK
-pIIeVr3tIxQ	BOT_CHECK
-M-6yA-3iMOw	BOT_CHECK
-MU0qexL9obc	BOT_CHECK
-lJtttygX7D0	BOT_CHECK
-eZNmawxqg9Y	BOT_CHECK
-1Pz6riColcw	BOT_CHECK
-KnZlBT1uqS0	BOT_CHECK
-KZoXMNwSU88	BOT_CHECK
-uvYUvmoZwBk	BOT_CHECK
-CK6LGLzZXs0	BOT_CHECK
-tWlL8G8EOu4	BOT_CHECK
-2zGdVZi3rSc	BOT_CHECK
-3TwjAP2tzWk	BOT_CHECK
-zhOGPQWumXw	BOT_CHECK
-omUM-aA3_gc	BOT_CHECK
-BV4RTx1rBTE	BOT_CHECK
-KGDFwbrbYsk	BOT_CHECK
-8sZH3OXDbBA	BOT_CHECK
-TuUdqo_7SGQ	BOT_CHECK
-jX9bSpUmwJ8	BOT_CHECK
-I7s7KoWMnzU	BOT_CHECK
-v6TV-fuUMbw	BOT_CHECK
-wGClrZIgmtE	BOT_CHECK
-G5qVLPKSQUk	BOT_CHECK
+oRhkf2hNcdQ	ERROR: [youtube] oRhkf2hNcdQ: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+acmeSGfGpCY	ERROR: [youtube] acmeSGfGpCY: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+2ShVvki6VAM	ERROR: [youtube] 2ShVvki6VAM: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+ce_tjcL8oeI	ERROR: [youtube] ce_tjcL8oeI: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+pEd3KtfdrnU	ERROR: [youtube] pEd3KtfdrnU: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+v8CJKCKxX4Q	ERROR: [youtube] v8CJKCKxX4Q: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+XpjPAWu522E	ERROR: [youtube] XpjPAWu522E: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+qYdejVkYWi0	ERROR: [youtube] qYdejVkYWi0: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+MYRHo-E79iw	ERROR: [youtube] MYRHo-E79iw: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+M-6yA-3iMOw	ERROR: [youtube] M-6yA-3iMOw: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+UMEQeGjuyx8	ERROR: [youtube] UMEQeGjuyx8: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+Cp-oHYPhuP0	ERROR: [youtube] Cp-oHYPhuP0: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+NCDdX40qwZg	ERROR: [youtube] NCDdX40qwZg: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+DdatAHPrCzQ	ERROR: [youtube] DdatAHPrCzQ: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+-uVbEHvkrpg	ERROR: [youtube] -uVbEHvkrpg: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+YUEo252IpsA	ERROR: [youtube] YUEo252IpsA: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+hdbwYMq_IcQ	ERROR: [youtube] hdbwYMq_IcQ: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+cQml5-AfTGI	ERROR: [youtube] cQml5-AfTGI: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+41JfSiPGtBU	ERROR: [youtube] 41JfSiPGtBU: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+c9p7Lpdbf98	ERROR: [youtube] c9p7Lpdbf98: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+iyhe0du7e9E	ERROR: [youtube] iyhe0du7e9E: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+bhjzm7giTPg	ERROR: [youtube] bhjzm7giTPg: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
 m8BLVEznmRs	ERROR: [youtube] m8BLVEznmRs: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+CQRXLt0_jW4	ERROR: [youtube] CQRXLt0_jW4: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+EOMhE5I1Igo	ERROR: [youtube] EOMhE5I1Igo: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+w2oX2rgUvCM	ERROR: [youtube] w2oX2rgUvCM: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+xDZmxrI9ZqU	ERROR: [youtube] xDZmxrI9ZqU: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+67x_qU5UJUA	ERROR: [youtube] 67x_qU5UJUA: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+3uFquoDr9Us	ERROR: [youtube] 3uFquoDr9Us: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+KaZ3mUsuTAw	ERROR: [youtube] KaZ3mUsuTAw: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+OQM4J0sqb7E	ERROR: [youtube] OQM4J0sqb7E: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+TQ-QeFfK_Ho	ERROR: [youtube] TQ-QeFfK_Ho: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+BIiwmOlpDro	ERROR: [youtube] BIiwmOlpDro: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+MU0qexL9obc	ERROR: [youtube] MU0qexL9obc: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+lJtttygX7D0	ERROR: [youtube] lJtttygX7D0: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+uvYUvmoZwBk	ERROR: [youtube] uvYUvmoZwBk: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+eZNmawxqg9Y	ERROR: [youtube] eZNmawxqg9Y: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+1Pz6riColcw	ERROR: [youtube] 1Pz6riColcw: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+KZoXMNwSU88	ERROR: [youtube] KZoXMNwSU88: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+KnZlBT1uqS0	ERROR: [youtube] KnZlBT1uqS0: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+WeoSFSFeibk	ERROR: [youtube] WeoSFSFeibk: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+2zGdVZi3rSc	ERROR: [youtube] 2zGdVZi3rSc: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+3TwjAP2tzWk	ERROR: [youtube] 3TwjAP2tzWk: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+zhOGPQWumXw	ERROR: [youtube] zhOGPQWumXw: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+omUM-aA3_gc	ERROR: [youtube] omUM-aA3_gc: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+BV4RTx1rBTE	ERROR: [youtube] BV4RTx1rBTE: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+KGDFwbrbYsk	ERROR: [youtube] KGDFwbrbYsk: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+8sZH3OXDbBA	ERROR: [youtube] 8sZH3OXDbBA: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+TuUdqo_7SGQ	ERROR: [youtube] TuUdqo_7SGQ: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+I7s7KoWMnzU	ERROR: [youtube] I7s7KoWMnzU: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+v6TV-fuUMbw	ERROR: [youtube] v6TV-fuUMbw: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+wGClrZIgmtE	ERROR: [youtube] wGClrZIgmtE: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+G5qVLPKSQUk	ERROR: [youtube] G5qVLPKSQUk: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
 geU4zYR_cWs	ERROR: [youtube] geU4zYR_cWs: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+xWVjNwoPBkU	ERROR: [youtube] xWVjNwoPBkU: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
 njn6krU3tQ8	ERROR: [youtube] njn6krU3tQ8: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
-oTjFbKJYkkw	ERROR: [youtube] oTjFbKJYkkw: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
-g6z4R64RMqo	ERROR: [youtube] g6z4R64RMqo: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
-Fo59LlkTDe4	ERROR: [youtube] Fo59LlkTDe4: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
-OzWFpKxqIIU	ERROR: [youtube] OzWFpKxqIIU: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
 VRWxDrFoSus	ERROR: [youtube] VRWxDrFoSus: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
-9TzZNdqSohU	ERROR: [youtube] 9TzZNdqSohU: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
-a7Pd0Xzfe_Y	ERROR: [youtube] a7Pd0Xzfe_Y: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
-MeVoMgN4JEc	ERROR: [youtube] MeVoMgN4JEc: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
 Nijhy5jrsSc	ERROR: [youtube] Nijhy5jrsSc: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+g6z4R64RMqo	ERROR: [youtube] g6z4R64RMqo: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+YKZLTo93ULY	ERROR: [youtube] YKZLTo93ULY: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+OzWFpKxqIIU	ERROR: [youtube] OzWFpKxqIIU: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+Fo59LlkTDe4	ERROR: [youtube] Fo59LlkTDe4: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
 pouKIooZS8U	ERROR: [youtube] pouKIooZS8U: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
-9QbZ0jpk1aI	ERROR: [youtube] 9QbZ0jpk1aI: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+vAMiyteJS_M	ERROR: [youtube] vAMiyteJS_M: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
 t2TGvr7DA6g	ERROR: [youtube] t2TGvr7DA6g: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
-CgLstJ1lvJ8	ERROR: [youtube] CgLstJ1lvJ8: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
-3C0BdIn6Hdo	ERROR: [youtube] 3C0BdIn6Hdo: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+KsHtOlpdsgc	ERROR: [youtube] KsHtOlpdsgc: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+jiLCVYVyosU	ERROR: [youtube] jiLCVYVyosU: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+9QbZ0jpk1aI	ERROR: [youtube] 9QbZ0jpk1aI: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+7qpffLZVbUQ	ERROR: [youtube] 7qpffLZVbUQ: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
+Am3cJzNFfIg	ERROR: [youtube] Am3cJzNFfIg: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a
